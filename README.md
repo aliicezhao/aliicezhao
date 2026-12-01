@@ -1,3 +1,3 @@
 hi i'm alice
 
-[site](https://aliicezhao.github.io/) · [linkedin](https://www.linkedin.com/in/aliceayz/)
+[site](https://aliicezhao.com) · [linkedin](https://www.linkedin.com/in/aliicezhao/)
